@@ -110,7 +110,7 @@ const H=[['💰','Earn Online','Practical ways to start earning from your skills
 ['🎮','Studio &amp; Gaming Hub','One portal for creators and gamers.',['LUTs, presets and overlays','SFX, music and game assets','Templates and studio resources']],
 ['🤖','AI Tools Guide','The right AI tool for the right job.',['Best tools by category','Step-by-step use cases','Prompts and workflows']],
 ['📈','Creator Growth','Monetization rules, explained simply.',['YouTube, Facebook and Instagram criteria','Eligibility and policy updates','Growth tips that work']]];
-const G=(s,b)=>'https://mail.google.com/mail/?view=cm&fs=1&to='+C.mail+'&su='+encodeURIComponent(s)+'&body='+encodeURIComponent(b);$$('[data-l]').forEach(a=>{const ml=a.dataset.l=='mail';a.href=ml?G('Project inquiry','Hi Divyanshu,'):C[a.dataset.l];if(ml){a.target='_blank';a.rel='noopener'}});
+const G=(s,b)=>'mailto:'+C.mail+'?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(b),GW=(s,b)=>'https://mail.google.com/mail/?view=cm&fs=1&to='+C.mail+'&su='+encodeURIComponent(s)+'&body='+encodeURIComponent(b);$$('[data-l]').forEach(a=>{const ml=a.dataset.l=='mail';a.href=ml?G('Project inquiry',''):C[a.dataset.l]});
 const chips=a=>a.map(t=>`<span>${t}</span>`).join('');$('#tl').innerHTML=chips(C.tools);$('#at').innerHTML=chips(C.ai);
 const R=['earn','learn','gaming','ai-tools','growth'];$('.hb').innerHTML=H.map((h,i)=>`<a href=#${R[i]} class="cd rv"><span class=n>0${i+1}</span><div class=ic>${h[0]}</div><h3>${h[1]}</h3><p>${h[2]}</p><ul>${h[3].map(l=>`<li>${l}</li>`).join('')}</ul><span class=soon>OPEN PAGE</span></a>`).join('');
 $('.in2').innerHTML='<b>Inside:</b>'+H.map((h,i)=>`<a href=#${R[i]}>${h[0]} ${h[1]}</a>`).join('');
